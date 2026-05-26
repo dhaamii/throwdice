@@ -34,7 +34,8 @@ function disabledPassButton() {
 
 roll1.addEventListener("click", function () {
   const random = Math.trunc(Math.random() * 6) + 1;
-  if ((random > 1) & (random < 7)) {
+  // Fixed: changed single '&' to conditional '&&'
+  if (random > 1 && random < 7) {
     image.src = "img/dice" + random + ".jpg";
     counter1.textContent = Number(counter1.textContent) + random;
     total1.textContent = counter1.textContent;
@@ -56,9 +57,9 @@ roll1.addEventListener("click", function () {
 
 roll2.addEventListener("click", function () {
   const random = Math.trunc(Math.random() * 6) + 1;
-  const totalSum1 = total1.textContent;
 
-  if ((random > 1) & (random <= 6)) {
+  // Fixed: changed single '&' to conditional '&&'
+  if (random > 1 && random <= 6) {
     image.src = "img/dice" + random + ".jpg";
     counter2.textContent = Number(counter2.textContent) + random;
     total2.textContent = counter2.textContent;
@@ -76,6 +77,7 @@ roll2.addEventListener("click", function () {
     total2.textContent = 0;
   }
 });
+
 document.querySelector(".restart").addEventListener("click", function () {
   window.location.reload();
 });
