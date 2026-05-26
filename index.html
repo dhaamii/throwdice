@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>ROLL THE DICE</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        height: 100vh;
+        width: 100wh;
+        display: flex;
+        align-items: center;
+        background-color: lightblue;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: inherit;
+      }
+
+      .check1,
+      .check2 {
+        cursor: pointer;
+      }
+
+      .counter1,
+      .counter2 {
+        font-size: 50px;
+      }
+
+      .game-button {
+        position: fixed;
+        top: 10px;
+      }
+      .game,
+      .restart {
+        color: rgb(255, 0, 0);
+      }
+
+      .player1,
+      .roll1,
+      .total1,
+      .counter1 {
+        color: blue;
+      }
+
+      .result {
+        color: black;
+      }
+      .result-button {
+        position: fixed;
+        bottom: 10px;
+      }
+      .player2,
+      .roll2,
+      .total2,
+      .counter2 {
+        color: rgb(128, 0, 122);
+      }
+
+      p {
+        font-family: sans-serif;
+        font-size: 50px;
+        width: 100%;
+        padding: 30px;
+        color: white;
+      }
+
+      .roll1,
+      .roll2,
+      .restart,
+      .pass {
+        cursor: pointer;
+      }
+
+      button {
+        color: white;
+        font-size: 25px;
+      }
+
+      .pass {
+        color: black;
+                   }
+
+      .roll1 {
+        display: block;
+        opacity: 100%;
+      }
+      .roll2 {
+        display: none;
+        opacity: 100%;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="game-button">
+      <p class="game" id="game">
+        Roll the Dice?? <p>
+          <button class="restart" id="restart">RESTART</button>
+        </p>
+      </p>
+    </div>
+
+    <div>
+      <p class="player1" id="player1">Player1</p>
+      <button class="roll1" id="roll1">ROLL</button>
+      <p class="total1" id="total1">00</p>
+      <p class="counter1" id="counter1">0</p>
+    </div>
+    <div>
+      <img class="image" id="image" src="img/dice.jpg" />
+     <p>
+       <button class="pass" id="pass">PASS</button>
+      </p>
+    </div>
+    <div>
+      <p class="player2" id="player2">Player2</p>
+      <button class="roll2" id="roll2">ROLL</button>
+      <p class="total2" id="total2">00</p>
+      <p class="counter2" id="counter2">0</p>
+    </div>
+    <div class="result-button">
+      <p class="result" id="result">RESULT</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
